@@ -37,7 +37,7 @@
 		<java.version>25</java.version>
 		<jacoco.version>0.8.15</jacoco.version>
 		<postgresql.version>42.7.11</postgresql.version>
-		<spring-modulith.version>2.0.6</spring-modulith.version>
+		<spring-modulith.version>2.1.0</spring-modulith.version>
 		<tomcat.version>11.0.22</tomcat.version>
 	</properties>
 	<dependencies>
